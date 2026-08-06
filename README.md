@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hey, I'm VibezZzCoder 👋
 
-<!--
-**VibezZzCoder/VibezZzCoder** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build stuff — free and open source, always experimenting.
 
-Here are some ideas to get you started:
+Lately that's tiny browser games (single-file HTML, no build step, playable right on GitHub Pages) and homebrew ROMs. More on the way, and not just games.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👀 Have a look around
+
+Everything lives in my [repositories](https://github.com/VibezZzCoder?tab=repositories) — each one has a description so you can tell what's what at a glance.
+
+## ⚡ How I work
+
+Open source, offline-friendly, built with AI coding agents and a lot of iteration.
