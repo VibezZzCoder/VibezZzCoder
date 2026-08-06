@@ -10,4 +10,4 @@ Everything lives in my [repositories](https://github.com/VibezZzCoder?tab=reposi
 
 ## ⚡ How I work
 
-Open source, offline-friendly, built with AI coding agents and a lot of iteration.
+Open source, offline-friendly, original ideas built with AI coding agents and a lot of iteration.
