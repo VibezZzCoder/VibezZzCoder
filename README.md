@@ -2,7 +2,7 @@
 
 I build stuff — free and open source, always experimenting.
 
-Lately that's tiny browser games (single-file HTML, no build step, playable right on GitHub Pages) and homebrew ROMs. More on the way, and not just games.
+Lately that's tiny browser games (single-file HTML, no build step, playable right on GitHub Pages) and SNES homebrew ROMs (C-Lang, Assembly). More on the way, and not just games.
 
 ## 👀 Have a look around
 
