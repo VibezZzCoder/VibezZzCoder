@@ -1,13 +1,13 @@
 # Hey, I'm VibezZzCoder 👋
 
-I build stuff — free and open source, always experimenting.
+I'm Edwin. I build whatever I'm curious about. Lately that's been browser games, SNES homebrew, and interactive study apps. Next? We'll see.
 
-Lately that's browser games (playable right on GitHub Pages) for convenient multi-platform playability, and original SNES homebrew ROMs (C-Lang, Assembly) that can be flashed to a physical cartridge. More on the way, and not just games.
+## What I'm building lately
 
-## 👀 Have a look around
+- **Browser Games** · [Open the Arcade](https://vibezzzcoder.github.io/) and play right in your browser.
+- **SNES Homebrew** · [Browse the cartridge shelf](https://erodmen.com/) for original ROMs built in C and assembly.
+- **Interactive Study** · [Hopak Trainer](https://hopak.erodmen.com/) is a free dance study companion. Turn the 3D dancer, slow down a move, or follow along.
 
-Everything lives in my [repositories](https://github.com/VibezZzCoder?tab=repositories) — each one has a description so you can tell what's what at a glance.
+I build with AI coding agents and a lot of iteration. Check each repo for its license.
 
-## ⚡ How I work
-
-Open source, offline-friendly, original ideas built with AI coding agents and a lot of iteration.
+[My website](https://erodmen.com/) · [All repositories](https://github.com/VibezZzCoder?tab=repositories)
