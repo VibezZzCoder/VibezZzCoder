@@ -6,7 +6,9 @@ I'm Edwin. I build whatever I'm curious about. Lately that's been browser games,
 
 - **Browser Games** · [Open the Arcade](https://vibezzzcoder.github.io/) and play right in your browser.
 - **SNES Homebrew** · [Browse the cartridge shelf](https://erodmen.com/) for original ROMs built in C and assembly.
-- **Interactive Study** · [Hopak Trainer](https://hopak.erodmen.com/) is a free dance study companion. Turn the 3D dancer, slow down a move, or follow along.
+- **Interactive Study** · Free browser-based study companions:
+  - [Hopak Trainer](https://hopak.erodmen.com/) — explore dance movements in 3D, slow them down, or follow along.
+  - [Taido Kyohan](https://taido.erodmen.com/) — an unofficial, non-commercial companion for studying martial arts techniques in 3D.
 
 I build with AI coding agents and a lot of iteration. Check each repo for its license.
 
